@@ -61,12 +61,6 @@
 
   /* ---------- Booking ---------- */
   var form = $("#bookingForm"), err = $("#formErr"), ok = $("#formOk");
-  var dateEl = $("#fDate");
-  if (dateEl) {
-    var t = new Date(); t.setMinutes(t.getMinutes() - t.getTimezoneOffset());
-    dateEl.min = t.toISOString().slice(0, 10);
-  }
-
   $$("[data-book]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var v = btn.getAttribute("data-book");
@@ -90,24 +84,14 @@
       name: f.name.value.trim(),
       phone: f.phone.value.replace(/\D/g, ""),
       actype: f.actype.value,
-      service: f.service.value,
-      date: f.date.value,
-      slot: f.slot.value,
-      address: f.address.value.trim(),
-      note: f.note.value.trim()
+      service: f.service.value
     };
     if (d.name.length < 2) { showErr("Kripya apna naam likhein."); f.name.focus(); return null; }
     if (!/^[6-9]\d{9}$/.test(d.phone)) { showErr("Sahi 10 digit ka mobile number daalein."); f.phone.focus(); return null; }
     if (!d.actype) { showErr("AC ka type chunein."); f.actype.focus(); return null; }
     if (!d.service) { showErr("Service chunein."); f.service.focus(); return null; }
-    if (d.address.length < 6) { showErr("Poora pata likhein."); f.address.focus(); return null; }
     err.hidden = true;
     return d;
-  }
-
-  function fmtDate(s) {
-    if (!s) return "Jaldi se jaldi";
-    var p = s.split("-"); return p[2] + "-" + p[1] + "-" + p[0];
   }
 
   function buildText(d) {
@@ -117,11 +101,7 @@
       "Naam: " + d.name,
       "Mobile: " + d.phone,
       "AC Type: " + d.actype,
-      "Service: " + d.service,
-      "Tareekh: " + fmtDate(d.date),
-      "Time: " + d.slot,
-      "Pata: " + d.address,
-      d.note ? "Note: " + d.note : ""
+      "Service: " + d.service
     ].filter(Boolean).join("\n");
   }
 
