@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avrok Cooling System emblem">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#aebbd6"/>
+      <stop offset="1" stop-color="#f3f6ff"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38d0ff"/>
+      <stop offset="1" stop-color="#1e6bff"/>
+    </linearGradient>
+    <linearGradient id="blueFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b8bff"/>
+      <stop offset="1" stop-color="#0b3fc4"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="#071a4a"/>
+  <ellipse cx="60" cy="68" rx="50" ry="19" transform="rotate(-18 60 68)" fill="none" stroke="url(#ring)" stroke-width="7" opacity=".95"/>
+  <path fill-rule="evenodd" d="M60 10 L102 108 H80 L73 90 H47 L40 108 H18 Z M60 40 L68 70 H52 Z" fill="url(#silver)" stroke="#6f84b0" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M60 10 L18 108 H40 L47 90 H60 V70 H52 L60 40 Z" fill="url(#blueFace)" opacity=".85"/>
+  <path d="M14 78 C 30 100, 78 104, 108 62" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <g stroke="#e6f6ff" stroke-width="2.2" stroke-linecap="round" transform="translate(90 26)">
+    <path d="M0 -9V9M-8 -4.5L8 4.5M-8 4.5L8 -4.5"/>
+  </g>
+</svg>

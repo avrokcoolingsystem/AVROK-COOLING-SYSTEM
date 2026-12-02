@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 150" role="img" aria-label="Avrok Cooling System logo">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#aebbd6"/>
+      <stop offset="1" stop-color="#f3f6ff"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38d0ff"/>
+      <stop offset="1" stop-color="#1e6bff"/>
+    </linearGradient>
+    <linearGradient id="blueFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b8bff"/>
+      <stop offset="1" stop-color="#0b3fc4"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset=".5" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- emblem -->
+  <g transform="translate(2 12) scale(1.1)">
+    <ellipse cx="60" cy="68" rx="50" ry="19" transform="rotate(-18 60 68)" fill="none" stroke="url(#ring)" stroke-width="7"/>
+    <path fill-rule="evenodd" d="M60 10 L102 108 H80 L73 90 H47 L40 108 H18 Z M60 40 L68 70 H52 Z" fill="url(#silver)" stroke="#6f84b0" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M60 10 L18 108 H40 L47 90 H60 V70 H52 L60 40 Z" fill="url(#blueFace)" opacity=".85"/>
+    <path d="M14 78 C 30 100, 78 104, 108 62" fill="none" stroke="url(#ring)" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- wordmark: AVR [snowflake O] K -->
+  <g font-family="Poppins, 'Arial Black', Arial, sans-serif" font-weight="900">
+    <text x="140" y="86" font-size="62" fill="url(#silver)" stroke="#5b6f9c" stroke-width="1" textLength="148" lengthAdjust="spacingAndGlyphs">AVR</text>
+    <circle cx="316" cy="62" r="25" fill="#071a4a" stroke="url(#ring)" stroke-width="6"/>
+    <g stroke="#e6f6ff" stroke-width="2.6" stroke-linecap="round" transform="translate(316 62)">
+      <path d="M0 -15V15M-13 -7.5L13 7.5M-13 7.5L13 -7.5"/>
+      <path d="M-3 -12L0 -9L3 -12M-3 12L0 9L3 12" stroke-width="1.6"/>
+    </g>
+    <text x="347" y="86" font-size="62" fill="url(#silver)" stroke="#5b6f9c" stroke-width="1" textLength="46" lengthAdjust="spacingAndGlyphs">K</text>
+  </g>
+  <text x="396" y="40" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#cfe0ff">TM</text>
+
+  <!-- tagline bar -->
+  <rect x="140" y="100" width="254" height="30" rx="5" fill="url(#gold)"/>
+  <text x="267" y="121" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="17" font-weight="800" fill="#0b2a78" textLength="224" lengthAdjust="spacingAndGlyphs">COOLING SYSTEM</text>
+</svg>
