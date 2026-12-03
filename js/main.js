@@ -65,7 +65,8 @@
     btn.addEventListener("click", function () {
       var v = btn.getAttribute("data-book");
       var isService = btn.getAttribute("data-type") === "service";
-      var sel = isService ? $("#fService") : $("#fAcType");
+      var sel = isService ? null : $("#fAcType");
+      if (isService) { var hs = $("#fService"); if (hs) hs.value = v; }
       if (sel) {
         for (var i = 0; i < sel.options.length; i++) {
           if (sel.options[i].text === v) { sel.selectedIndex = i; break; }
@@ -89,7 +90,6 @@
     if (d.name.length < 2) { showErr("Kripya apna naam likhein."); f.name.focus(); return null; }
     if (!/^[6-9]\d{9}$/.test(d.phone)) { showErr("Sahi 10 digit ka mobile number daalein."); f.phone.focus(); return null; }
     if (!d.actype) { showErr("AC ka type chunein."); f.actype.focus(); return null; }
-    if (!d.service) { showErr("Service chunein."); f.service.focus(); return null; }
     err.hidden = true;
     return d;
   }
@@ -101,7 +101,7 @@
       "Naam: " + d.name,
       "Mobile: " + d.phone,
       "AC Type: " + d.actype,
-      "Service: " + d.service
+      d.service ? "Service: " + d.service : ""
     ].filter(Boolean).join("\n");
   }
 

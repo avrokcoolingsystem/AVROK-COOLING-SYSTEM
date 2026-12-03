@@ -344,7 +344,7 @@
           <input type="tel" name="phone" required inputmode="numeric" maxlength="10" autocomplete="tel" placeholder="10 digit number">
         </label>
       </div>
-      <div class="row">
+      <div class="row row--one">
         <label>AC ka Type *
           <select name="actype" id="fAcType" required>
             <option value="">Chunein…</option>
@@ -352,13 +352,7 @@
             <option>Tower AC</option><option>VRF / Central AC</option><option>Ductable / Packaged AC</option><option>Pata nahi</option>
           </select>
         </label>
-        <label>Service *
-          <select name="service" id="fService" required>
-            <option value="">Chunein…</option>
-            <option>AC Installation</option><option>AC Repair</option><option>AC Service / Deep Cleaning</option>
-            <option>Gas Filling</option><option>Annual Maintenance (AMC)</option><option>AC Uninstall / Shifting</option><option>Kuch aur</option>
-          </select>
-        </label>
+        <input type="hidden" name="service" id="fService" value="">
       </div>
       <p class="form__err" id="formErr" role="alert" hidden></p>
       <div class="form__btns">
