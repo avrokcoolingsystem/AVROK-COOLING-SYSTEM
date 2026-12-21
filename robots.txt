@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://avrok-cooling-system.kesug.com/sitemap.xml
